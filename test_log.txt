@@ -1,0 +1,4 @@
+User logged in from 192.168.1.100
+Accessed malicious.com
+Normal activity from 10.0.0.5
+Connection from 192.168.1.100
